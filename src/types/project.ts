@@ -1,6 +1,18 @@
 export type CraftType = 'knit' | 'crochet';
 export type ProjectStatus = 'active' | 'paused' | 'completed' | 'archived';
 
+export interface RowMarker {
+    id: string;
+    partId: string;
+    userId?: string;
+    row: number;
+    name: string;
+    description?: string;
+    createdAt: string;
+    updatedAt: string;
+    deletedAt?: string;
+}
+
 export interface SecondaryCounter {
     id: string;
     userId?: string;
@@ -30,6 +42,7 @@ export interface ProjectPart {
     yarnDetails?: string;
     notes?: string;
     secondaryCounters: SecondaryCounter[];
+    rowMarkers: RowMarker[];
 }
 
 export interface Project {
