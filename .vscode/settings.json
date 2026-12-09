@@ -40,5 +40,8 @@
 
     "editor.fontFamily": "'Geist Mono', monospace",
     "editor.fontLigatures": true,
-    "prettier.singleQuote": true
+    "prettier.singleQuote": true,
+    "json.schemaDownload.trustedDomains": {
+        "https://supabase.com/schemas/": true
+    }
 }
